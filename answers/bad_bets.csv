@@ -1,0 +1,192 @@
+bet_id,cause
+B00003,lagging BOOK_C pulled our equal-weight price off fair
+B00004,noisy BOOK_B tick pulled our equal-weight price off fair
+B00005,lagging BOOK_C pulled our equal-weight price off fair
+B00006,lagging BOOK_C pulled our equal-weight price off fair
+B00007,lagging BOOK_C pulled our equal-weight price off fair
+B00008,lagging BOOK_C pulled our equal-weight price off fair
+B00009,lagging BOOK_C pulled our equal-weight price off fair
+B00010,lagging BOOK_C pulled our equal-weight price off fair
+B00011,lagging BOOK_C pulled our equal-weight price off fair
+B00012,lagging BOOK_C pulled our equal-weight price off fair
+B00013,lagging BOOK_C pulled our equal-weight price off fair
+B00014,lagging BOOK_C pulled our equal-weight price off fair
+B00015,lagging BOOK_C pulled our equal-weight price off fair
+B00016,lagging BOOK_C pulled our equal-weight price off fair
+B00017,noisy BOOK_B tick pulled our equal-weight price off fair
+B00018,lagging BOOK_C pulled our equal-weight price off fair
+B00020,lagging BOOK_C pulled our equal-weight price off fair
+B00021,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B00023,lagging BOOK_C pulled our equal-weight price off fair
+B00026,lagging BOOK_C pulled our equal-weight price off fair
+B00027,lagging BOOK_C pulled our equal-weight price off fair
+B00029,lagging BOOK_C pulled our equal-weight price off fair
+B00031,lagging BOOK_C pulled our equal-weight price off fair
+B00032,lagging BOOK_C pulled our equal-weight price off fair
+B00033,lagging BOOK_C pulled our equal-weight price off fair
+B00034,lagging BOOK_C pulled our equal-weight price off fair
+B00035,lagging BOOK_C pulled our equal-weight price off fair
+B00036,lagging BOOK_C pulled our equal-weight price off fair
+B00040,lagging BOOK_C pulled our equal-weight price off fair
+B00044,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B00050,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B00063,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B00066,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B00088,lagging BOOK_C pulled our equal-weight price off fair
+B00089,lagging BOOK_C pulled our equal-weight price off fair
+B00106,SGP priced as independent legs; correlated legs (true/indep prob x1.14)
+B00111,SGP priced as independent legs; correlated legs (true/indep prob x1.15)
+B00129,SGP priced as independent legs; correlated legs (true/indep prob x1.17)
+B00226,lagging BOOK_C pulled our equal-weight price off fair
+B00287,SGP priced as independent legs; correlated legs (true/indep prob x1.13)
+B00322,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B00359,lagging BOOK_C pulled our equal-weight price off fair
+B00370,lagging BOOK_C pulled our equal-weight price off fair
+B00384,lagging BOOK_C pulled our equal-weight price off fair
+B00419,lagging BOOK_C pulled our equal-weight price off fair
+B00424,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B00426,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B00450,SGP priced as independent legs; correlated legs (true/indep prob x1.17)
+B00492,SGP priced as independent legs; correlated legs (true/indep prob x1.40)
+B00558,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B00614,SGP priced as independent legs; correlated legs (true/indep prob x1.37)
+B00659,SGP priced as independent legs; correlated legs (true/indep prob x1.16)
+B00726,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B00737,live bet 3.5s before score reached our feed (feed latency / courtsiding)
+B00742,live bet 5.0s before score reached our feed (feed latency / courtsiding)
+B00809,live bet 2.5s before score reached our feed (feed latency / courtsiding)
+B00839,lagging BOOK_C pulled our equal-weight price off fair
+B00867,lagging BOOK_C pulled our equal-weight price off fair
+B00875,lagging BOOK_C pulled our equal-weight price off fair
+B00878,noisy BOOK_B tick pulled our equal-weight price off fair
+B00882,lagging BOOK_C pulled our equal-weight price off fair
+B00948,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B00995,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B01001,bad feed tick: BOOK_B g09 moneyline sides swapped 18:48-18:50
+B01002,bad feed tick: BOOK_B g09 moneyline sides swapped 18:48-18:50
+B01005,bad feed tick: BOOK_B g09 moneyline sides swapped 18:48-18:50
+B01043,SGP priced as independent legs; correlated legs (true/indep prob x1.19)
+B01057,lagging BOOK_C pulled our equal-weight price off fair
+B01120,SGP priced as independent legs; correlated legs (true/indep prob x1.36)
+B01131,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B01136,SGP priced as independent legs; correlated legs (true/indep prob x1.16)
+B01167,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B01249,live bet 3.1s before score reached our feed (feed latency / courtsiding)
+B01254,live bet 5.3s before score reached our feed (feed latency / courtsiding)
+B01255,live bet 5.1s before score reached our feed (feed latency / courtsiding)
+B01261,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B01269,SGP priced as independent legs; correlated legs (true/indep prob x1.16)
+B01275,live bet 6.0s before score reached our feed (feed latency / courtsiding)
+B01276,SGP priced as independent legs; correlated legs (true/indep prob x1.16)
+B01298,SGP priced as independent legs; correlated legs (true/indep prob x1.16)
+B01312,live bet 6.5s before score reached our feed (feed latency / courtsiding)
+B01314,live bet 4.6s before score reached our feed (feed latency / courtsiding)
+B01350,SGP priced as independent legs; correlated legs (true/indep prob x1.15)
+B01366,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B01391,SGP priced as independent legs; correlated legs (true/indep prob x1.13)
+B01429,"stale price after news: Omar Fitzroy OUT (23:15), our price 75 min late"
+B01430,"stale price after news: Omar Fitzroy OUT (23:15), our price 75 min late"
+B01431,"stale price after news: Omar Fitzroy OUT (23:15), our price 75 min late"
+B01432,"stale price after news: Omar Fitzroy OUT (23:15), our price 75 min late"
+B01433,"stale price after news: Omar Fitzroy OUT (23:15), our price 75 min late"
+B01435,"stale prop after news: teammate Omar Fitzroy OUT, prop never re-priced"
+B01436,"stale prop after news: teammate Omar Fitzroy OUT, prop never re-priced"
+B01438,"stale price after news: Omar Fitzroy OUT (23:15), our price 75 min late"
+B01442,"stale prop after news: teammate Omar Fitzroy OUT, prop never re-priced"
+B01447,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B01449,"stale price after news: Omar Fitzroy OUT (23:15), our price 75 min late"
+B01452,"stale prop after news: teammate Omar Fitzroy OUT, prop never re-priced"
+B01457,"stale price after news: Omar Fitzroy OUT (23:15), our price 75 min late"
+B01460,"stale prop after news: teammate Omar Fitzroy OUT, prop never re-priced"
+B01462,"stale prop after news: teammate Omar Fitzroy OUT, prop never re-priced"
+B01480,"stale prop after news: teammate Omar Fitzroy OUT, prop never re-priced"
+B01595,noisy BOOK_B tick pulled our equal-weight price off fair
+B01610,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B01611,noisy BOOK_B tick pulled our equal-weight price off fair
+B01635,SGP priced as independent legs; correlated legs (true/indep prob x1.13)
+B01656,live bet 4.3s before score reached our feed (feed latency / courtsiding)
+B01668,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B01675,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B01681,lagging BOOK_C pulled our equal-weight price off fair
+B01686,lagging BOOK_C pulled our equal-weight price off fair
+B01710,lagging BOOK_C pulled our equal-weight price off fair
+B01716,lagging BOOK_C pulled our equal-weight price off fair
+B01719,lagging BOOK_C pulled our equal-weight price off fair
+B01726,lagging BOOK_C pulled our equal-weight price off fair
+B01727,SGP priced as independent legs; correlated legs (true/indep prob x1.12)
+B01729,lagging BOOK_C pulled our equal-weight price off fair
+B01732,lagging BOOK_C pulled our equal-weight price off fair
+B01733,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B01735,lagging BOOK_C pulled our equal-weight price off fair
+B01742,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B01743,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B01744,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B01747,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B01749,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B01756,lagging BOOK_C pulled our equal-weight price off fair
+B01758,lagging BOOK_C pulled our equal-weight price off fair
+B01760,lagging BOOK_C pulled our equal-weight price off fair
+B01766,lagging BOOK_C pulled our equal-weight price off fair
+B01792,noisy BOOK_B tick pulled our equal-weight price off fair
+B01802,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B01806,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B01820,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B01821,lagging BOOK_C pulled our equal-weight price off fair
+B01822,noisy BOOK_B tick pulled our equal-weight price off fair
+B01824,lagging BOOK_C pulled our equal-weight price off fair
+B01831,lagging BOOK_C pulled our equal-weight price off fair
+B01838,lagging BOOK_C pulled our equal-weight price off fair
+B01850,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B01856,lagging BOOK_C pulled our equal-weight price off fair
+B01868,lagging BOOK_C pulled our equal-weight price off fair
+B01872,lagging BOOK_C pulled our equal-weight price off fair
+B01891,SGP priced as independent legs; correlated legs (true/indep prob x1.18)
+B01895,lagging BOOK_C pulled our equal-weight price off fair
+B01904,lagging BOOK_C pulled our equal-weight price off fair
+B01908,lagging BOOK_C pulled our equal-weight price off fair
+B01917,"stale price after news: Felix Jessup OUT (17:25), our price 147 min late"
+B01922,"stale price after news: Felix Jessup OUT (17:25), our price 147 min late"
+B01924,"stale prop after news: teammate Felix Jessup OUT, prop never re-priced"
+B01928,"stale price after news: Felix Jessup OUT (17:25), our price 147 min late"
+B01931,"stale price after news: Felix Jessup OUT (17:25), our price 147 min late"
+B01938,lagging BOOK_C pulled our equal-weight price off fair
+B01943,"stale price after news: Felix Jessup OUT (17:25), our price 147 min late"
+B01945,"stale price after news: Felix Jessup OUT (17:25), our price 147 min late"
+B01950,"stale price after news: Felix Jessup OUT (17:25), our price 147 min late"
+B01953,"stale price after news: Felix Jessup OUT (17:25), our price 147 min late"
+B01981,"stale prop after news: teammate Felix Jessup OUT, prop never re-priced"
+B01995,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B02001,SGP priced as independent legs; correlated legs (true/indep prob x1.17)
+B02003,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B02005,SGP priced as independent legs; correlated legs (true/indep prob x1.16)
+B02033,SGP priced as independent legs; correlated legs (true/indep prob x1.17)
+B02077,live bet 5.1s before score reached our feed (feed latency / courtsiding)
+B02086,live bet 2.4s before score reached our feed (feed latency / courtsiding)
+B02094,live bet 4.6s before score reached our feed (feed latency / courtsiding)
+B02101,live bet 5.0s before score reached our feed (feed latency / courtsiding)
+B02111,live bet 4.2s before score reached our feed (feed latency / courtsiding)
+B02121,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B02133,live bet 5.4s before score reached our feed (feed latency / courtsiding)
+B02140,live bet 3.6s before score reached our feed (feed latency / courtsiding)
+B02142,live bet 3.6s before score reached our feed (feed latency / courtsiding)
+B02146,SGP priced as independent legs; correlated legs (true/indep prob x1.17)
+B02228,SGP priced as independent legs; correlated legs (true/indep prob x1.21)
+B02247,lagging BOOK_C pulled our equal-weight price off fair
+B02262,lagging BOOK_C pulled our equal-weight price off fair
+B02272,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B02274,SGP priced as independent legs; correlated legs (true/indep prob x1.13)
+B02303,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B02304,noisy BOOK_B tick pulled our equal-weight price off fair
+B02323,SGP priced as independent legs; correlated legs (true/indep prob x1.00)
+B02329,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B02357,noisy BOOK_B tick pulled our equal-weight price off fair
+B02362,noisy BOOK_B tick pulled our equal-weight price off fair
+B02372,noisy BOOK_B tick pulled our equal-weight price off fair
+B02424,noisy BOOK_B tick pulled our equal-weight price off fair
+B02426,SGP priced as independent legs; correlated legs (true/indep prob x1.38)
+B02498,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B02530,SGP priced as independent legs; correlated legs (true/indep prob x1.37)
+B02541,SGP priced as independent legs; correlated legs (true/indep prob x1.40)
+B02544,"mispriced prop: line set at season mean with flat -115, ignores skew/discreteness"
+B02563,noisy BOOK_B tick pulled our equal-weight price off fair
+B02568,noisy BOOK_B tick pulled our equal-weight price off fair
