@@ -8,7 +8,7 @@
 
 **Done myself**
 - Gave the signals for separating sharp accounts from lucky ones: betting close to news or tip-off, stake size, and consistently beating the closing line.
-- Checked the book ranking against how real markets work: the lowest-vig book that moves first is the sharp reference, the way Pinnacle typically is (even though they aren't always the holy grail) I agreed with the 90/10/0 weights after seeing that BOOK_A's price leads the other two.
+- Checked the book ranking against how real markets work: the lowest-vig book that moves first is the sharp reference, the way Pinnacle typically is (even though they aren't always the holy grail). I agreed with the 90/10/0 weights after seeing that BOOK_A's price leads the other two.
 - Reviewed the linked-account cluster and the final outputs before submitting.
 
 **Where the AI was wrong, and how it was caught**
