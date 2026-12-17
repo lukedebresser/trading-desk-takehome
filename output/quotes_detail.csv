@@ -1,0 +1,61 @@
+request_id,price,max_stake,p_fair,note,account_id
+R001,-195.0,35.0,0.6142,proj 5.3 reb (Miles Quarles OUT); normal: full size,acct_6374
+R002,-144.0,105.0,0.5481,proj 4.4 reb; normal: full size,acct_8572
+R003,-162.0,250.0,0.5984,"proj 5.1 reb; limited account: thin price, small size",acct_8432
+R004,-230.0,250.0,0.6759,"proj 21.8 pts (Miles Quarles OUT); limited account: thin price, small size",acct_1658
+R005,-230.0,250.0,0.6759,"proj 21.8 pts (Miles Quarles OUT); limited account: thin price, small size",acct_8173
+R006,-267.0,65.0,0.6759,proj 21.8 pts (Miles Quarles OUT); normal: full size,acct_6709
+R007,-158.0,210.0,0.5695,proj 15.9 pts (Miles Quarles OUT); normal: full size,acct_1020
+R008,-120.0,40.0,0.507,proj 9.8 pts; normal: full size,acct_1902
+R009,-139.0,830.0,0.5393,proj 10.3 reb; more_room: full size,acct_4441
+R010,-118.0,250.0,0.5239,"proj 6.8 ast; limited account: thin price, small size",acct_8432
+R011,108.0,10.0,0.4466,proj 18.5 pts; normal: full size,acct_5010
+R012,183.0,85.0,0.3279,proj 19.5 pts; normal: full size,acct_2898
+R013,-148.0,650.0,0.5547,proj 18.1 pts; more_room: full size,acct_2751
+R014,-170.0,500.0,0.585,proj 4.2 reb; normal: full size (capped: unproven high-stakes account),acct_1438
+R015,-176.0,250.0,0.6176,"proj 2.4 reb; limited account: thin price, small size",acct_9029
+R016,-153.0,155.0,0.5622,proj 14.1 pts; normal: full size,acct_1234
+R017,-140.0,30.0,0.5419,proj 20.3 pts; normal: full size,acct_4271
+R018,107.0,105.0,0.4471,proj 10.3 reb; normal: full size,acct_7389
+R019,109.0,85.0,0.4441,proj 9.3 pts; normal: full size,acct_4485
+R020,-195.0,20.0,0.6142,proj 12.6 pts; normal: full size,acct_6374
+R021,-133.0,215.0,0.5296,proj 15.4 pts; normal: full size,acct_7086
+R022,151.0,10.0,0.3701,proj 1.4 ast; normal: full size,acct_7241
+R023,135.0,60.0,0.3942,proj 25.2 pts; normal: full size,acct_2291
+R024,-147.0,15.0,0.553,proj 9.1 pts; normal: full size,acct_1372
+R025,-103.0,595.0,0.4705,proj 8.5 reb; more_room: full size,acct_2751
+R026,123.0,65.0,0.4167,proj 17.7 pts; normal: full size,acct_4271
+R027,-140.0,250.0,0.5657,"proj 11.2 pts; limited account: thin price, small size",acct_4230
+R028,116.0,705.0,0.4304,proj 12.1 pts; more_room: full size,acct_2751
+R029,-149.0,220.0,0.5561,proj 13.2 pts; normal: full size,acct_8320
+R030,130.0,740.0,0.4039,proj 19.5 pts; more_room: full size,acct_4441
+R031,302.0,100.0,0.2285,"2 legs, joint/indep x1.27; limited account: thin price, small size",acct_1661
+R032,,0.0,0.2526,"2 legs, joint/indep x1.26; limited account: thin price, small size; group G3_SGP_CORR cap $250/game reached",acct_9533
+R033,492.0,50.0,0.1502,"3 legs, joint/indep x1.68; limited account: thin price, small size; group G3_SGP_CORR cap $250/game reached",acct_1661
+R034,,0.0,0.2279,"2 legs, joint/indep x1.26; limited account: thin price, small size; group G3_SGP_CORR cap $250/game reached",acct_9533
+R035,,0.0,0.251,"2 legs, joint/indep x1.25; limited account: thin price, small size; group G3_SGP_CORR cap $250/game reached",acct_1661
+R036,,0.0,0.1501,"3 legs, joint/indep x1.68; limited account: thin price, small size; group G3_SGP_CORR cap $250/game reached",acct_9533
+R037,,0.0,0.2283,"2 legs, joint/indep x1.26; limited account: thin price, small size; group G3_SGP_CORR cap $250/game reached",acct_1661
+R038,265.0,100.0,0.2519,"2 legs, joint/indep x1.25; limited account: thin price, small size",acct_9533
+R039,509.0,100.0,0.1461,"3 legs, joint/indep x1.69; limited account: thin price, small size",acct_1661
+R040,,0.0,0.229,"2 legs, joint/indep x1.27; limited account: thin price, small size; group G3_SGP_CORR cap $250/game reached",acct_9533
+R041,561.0,95.0,0.124,"3 legs, joint/indep x1.05; normal: full size",acct_8274
+R042,582.0,30.0,0.1201,"3 legs, joint/indep x1.01; normal: full size",acct_1139
+R043,361.0,45.0,0.1841,"2 legs, joint/indep x0.78; normal: full size",acct_9176
+R044,324.0,15.0,0.2004,"2 legs, joint/indep x1.05; normal: full size",acct_7018
+R045,617.0,40.0,0.1185,"2 legs, joint/indep x1.00; normal: full size",acct_3840
+R046,418.0,10.0,0.164,"2 legs, joint/indep x1.00; normal: full size",acct_3452
+R047,555.0,25.0,0.1251,"3 legs, joint/indep x1.21; normal: full size",acct_2420
+R048,287.0,30.0,0.2195,"2 legs, joint/indep x1.16; normal: full size",acct_1273
+R049,851.0,20.0,0.0862,"3 legs, joint/indep x1.00; normal: full size",acct_2573
+R050,880.0,55.0,0.0836,"3 legs, joint/indep x0.60; normal: full size",acct_3262
+R051,456.0,250.0,0.1527,"2 legs, joint/indep x1.00; normal: full size",acct_7334
+R052,204.0,50.0,0.2791,"2 legs, joint/indep x1.00; normal: full size",acct_4271
+R053,337.0,15.0,0.1874,"3 legs, joint/indep x1.00; normal: full size",acct_4889
+R054,419.0,30.0,0.1636,"2 legs, joint/indep x1.00; normal: full size",acct_1902
+R055,262.0,100.0,0.2541,"2 legs, joint/indep x1.13; limited account: thin price, small size",acct_5705
+R056,907.0,100.0,0.0883,"3 legs, joint/indep x1.31; limited account: thin price, small size",acct_5644
+R057,304.0,100.0,0.2276,"2 legs, joint/indep x1.26; limited account: thin price, small size",acct_5644
+R058,710.0,3500.0,0.1012,"3 legs, joint/indep x0.86; more_room: full size (capped at $25,000 max payout)",acct_7028
+R059,623.0,3200.0,0.1175,"2 legs, joint/indep x0.73; more_room: full size",acct_7028
+R060,199.0,5500.0,0.2839,"2 legs, joint/indep x1.17; more_room: full size",acct_7028
